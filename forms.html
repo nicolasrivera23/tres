@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario</title>
+</head>
+<body>
+
+  <header></header>
+
+  <main>
+    <section>
+      <h2>Formulario</h2>
+        <form action="URL_de_destino" method="POST">
+          <fieldset>
+            <legend>Información Personal</legend>
+            
+            <label for="nombre">Nombre:</label> <br>
+            <input type="text" id="nombre" name="nombre"> <br>
+
+            <label for="email">Correo Electrónico:</label> <br>
+            <input type="email" id="email" name="email">
+          </fieldset>
+
+      <fieldset>
+        <legend>Motivo y Mensaje</legend>
+
+        <label for="motivo">Motivo:</label> <br>
+        <select id="motivo" name="motivo">
+          <option value="">-- Seleccioná una opción --</option>
+          <option value="consulta">Consulta</option>
+          <option value="soporte">Soporte</option>
+          <option value="otros">Otros</option>
+        </select>
+<br>
+        <label for="mensaje">Mensaje:</label> <br>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea>
+      </fieldset>
+
+      <section>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+      </section>
+    </form>
+    </section>
+
+    <section>
+      <h3>Login</h3>
+      <form action="">
+        <fieldset>
+          <legend>Inicio de Sesión</legend>
+          <input type="text" name="usr" id="usr" placeholder="Nombre de Usuario"> <br>
+          <input type="password" name="psw" id="psw" placeholder="Contraseña">
+          <section>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+          </section>
+        </fieldset>
+
+      </form>
+
+    </section>
+
+  </main>
+  
+  <footer>
+
+  </footer>
+
+</body>
+</html>
